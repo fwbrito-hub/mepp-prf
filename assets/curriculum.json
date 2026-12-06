@@ -1,27 +1,985 @@
 {
+  "schemaVersion": 2,
   "source": "QBStudy — Conteúdo Programático PRF Atualizado, edição 14/10/2026",
-  "base": "Edital PRF nº 1/2021",
-  "cover_total": 136,
-  "discipline_module_count": 17,
-  "items": [
-    {"name": "Língua Portuguesa", "main_topics": 8},
-    {"name": "Raciocínio Lógico-Matemático", "main_topics": 12},
-    {"name": "Informática", "main_topics": 5},
-    {"name": "Física", "main_topics": 8},
-    {"name": "Ética e Cidadania", "main_topics": 5},
-    {"name": "Geopolítica Brasileira", "main_topics": 10},
-    {"name": "Língua Estrangeira", "main_topics": 3},
-    {"name": "Legislação de Trânsito", "main_topics": 3},
-    {"name": "Direito Administrativo", "main_topics": 9},
-    {"name": "Direito Constitucional", "main_topics": 6},
-    {"name": "Direito Penal", "main_topics": 12},
-    {"name": "Direito Processual Penal", "main_topics": 8},
-    {"name": "Legislação Especial", "main_topics": 15},
-    {"name": "Direitos Humanos", "main_topics": 7},
-    {"name": "Direito Antidiscriminatório e Combate ao Racismo", "main_topics": 15},
-    {"name": "Prova Discursiva", "main_topics": 6},
-    {"name": "Súmulas e Jurisprudência (STF e STJ)", "main_topics": 4}
-  ],
-  "counting_rule": "Contar somente tópicos principais. Subitens são detalhamento e não aumentam a contagem.",
-  "status": "Estrutura inicial; transcrição integral e validação tópico a tópico ainda pendentes."
+  "base": "Edital PRF nº 1/2021 (referência da edição QBStudy; não é novo edital oficial)",
+  "cover": {
+    "disciplinesAndModules": 17,
+    "topics": 136,
+    "detailedItems": 436,
+    "updates": 64
+  },
+  "countingRule": "Para a estrutura MEPP deste app, os 136 títulos principais da matriz são tratados como assuntos. Os subitens numerados (ex.: 1.1, 1.2) permanecem como detalhamento da fonte, não como assuntos separados. A jurisprudência é transversal/complementar: a própria QBStudy esclarece que não é disciplina independente.",
+  "coreTopicCount": 126,
+  "complementaryTopicCount": 10,
+  "subjects": [
+    {
+      "id": "portugues",
+      "name": "Língua Portuguesa",
+      "block": "I — Conhecimentos básicos",
+      "kind": "core",
+      "topicCount": 8,
+      "topics": [
+        {
+          "id": "portugues-01",
+          "number": 1,
+          "title": "Compreensão e interpretação de textos de gêneros variados.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "portugues-02",
+          "number": 2,
+          "title": "Reconhecimento de tipos e gêneros textuais.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "portugues-03",
+          "number": 3,
+          "title": "Domínio da ortografia oficial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "portugues-04",
+          "number": 4,
+          "title": "Domínio dos mecanismos de coesão textual.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "portugues-05",
+          "number": 5,
+          "title": "Morfologia.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "portugues-06",
+          "number": 6,
+          "title": "Domínio da estrutura morfossintática do período.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "portugues-07",
+          "number": 7,
+          "title": "Reescrita de frases e parágrafos do texto.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "portugues-08",
+          "number": 8,
+          "title": "Correspondência oficial, conforme o Manual de Redação da Presidência da República.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "rlm",
+      "name": "Raciocínio Lógico-Matemático",
+      "block": "I — Conhecimentos básicos",
+      "kind": "core",
+      "topicCount": 12,
+      "topics": [
+        {
+          "id": "rlm-01",
+          "number": 1,
+          "title": "Fundamentos e operações matemáticas essenciais.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-02",
+          "number": 2,
+          "title": "Modelagem de situações-problema por meio de equações do 1º e do 2º graus e de sistemas lineares.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-03",
+          "number": 3,
+          "title": "Noção de função e análise gráfica.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-04",
+          "number": 4,
+          "title": "Taxas de variação de grandezas.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-05",
+          "number": 5,
+          "title": "Porcentagem.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-06",
+          "number": 6,
+          "title": "Regularidades e padrões em sequências.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-07",
+          "number": 7,
+          "title": "Noções de contagem e análise combinatória.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-08",
+          "number": 8,
+          "title": "Probabilidade.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-09",
+          "number": 9,
+          "title": "Noções de estatística e análise de dados.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-10",
+          "number": 10,
+          "title": "Teoria dos conjuntos: conceitos, operações, diagramas de Venn e problemas de contagem.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-11",
+          "number": 11,
+          "title": "Análise e interpretação de representações de figuras planas e espaciais.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "rlm-12",
+          "number": 12,
+          "title": "Métrica.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "block": "I — Conhecimentos básicos",
+      "kind": "core",
+      "topicCount": 5,
+      "topics": [
+        {
+          "id": "informatica-01",
+          "number": 1,
+          "title": "Conceitos de internet e intranet.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "informatica-02",
+          "number": 2,
+          "title": "Conceitos e modos de utilização de tecnologias, ferramentas, aplicativos e procedimentos associados à internet e à intranet.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "informatica-03",
+          "number": 3,
+          "title": "Computação em nuvem.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "informatica-04",
+          "number": 4,
+          "title": "Transformação digital.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "informatica-05",
+          "number": 5,
+          "title": "Conceitos de proteção e segurança da informação.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "fisica",
+      "name": "Física",
+      "block": "I — Conhecimentos básicos",
+      "kind": "core",
+      "topicCount": 8,
+      "topics": [
+        {
+          "id": "fisica-01",
+          "number": 1,
+          "title": "Fundamentos da Física: grandezas físicas, unidades de medida e análise dimensional.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "fisica-02",
+          "number": 2,
+          "title": "Cinemática escalar e cinemática vetorial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "fisica-03",
+          "number": 3,
+          "title": "Movimento circular.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "fisica-04",
+          "number": 4,
+          "title": "Leis de Newton e suas aplicações.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "fisica-05",
+          "number": 5,
+          "title": "Trabalho e potência.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "fisica-06",
+          "number": 6,
+          "title": "Energia cinética e energia potencial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "fisica-07",
+          "number": 7,
+          "title": "Quantidade de movimento e impulso.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "fisica-08",
+          "number": 8,
+          "title": "Colisões.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "etica",
+      "name": "Ética e Cidadania",
+      "block": "I — Conhecimentos básicos",
+      "kind": "core",
+      "topicCount": 5,
+      "topics": [
+        {
+          "id": "etica-01",
+          "number": 1,
+          "title": "Ética e moral.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "etica-02",
+          "number": 2,
+          "title": "Ética, princípios e valores.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "etica-03",
+          "number": 3,
+          "title": "Ética e função pública: integridade.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "etica-04",
+          "number": 4,
+          "title": "Ética no setor público.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "etica-05",
+          "number": 5,
+          "title": "Ética e democracia: exercício da cidadania.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "geopolitica",
+      "name": "Geopolítica Brasileira",
+      "block": "I — Conhecimentos básicos",
+      "kind": "core",
+      "topicCount": 10,
+      "topics": [
+        {
+          "id": "geopolitica-01",
+          "number": 1,
+          "title": "O Brasil político: nação e território.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-02",
+          "number": 2,
+          "title": "Organização do Estado brasileiro.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-03",
+          "number": 3,
+          "title": "Divisão inter-regional do trabalho e da produção no Brasil.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-04",
+          "number": 4,
+          "title": "Estrutura urbana brasileira e grandes metrópoles.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-05",
+          "number": 5,
+          "title": "Distribuição espacial da população no Brasil e movimentos migratórios internos.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-06",
+          "number": 6,
+          "title": "Integração entre indústria, estrutura urbana e setor agrícola no Brasil.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-07",
+          "number": 7,
+          "title": "Rede de transportes no Brasil: modais e principais infraestruturas.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-08",
+          "number": 8,
+          "title": "Integração do Brasil ao processo de internacionalização da economia.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-09",
+          "number": 9,
+          "title": "Geografia e gestão ambiental.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "geopolitica-10",
+          "number": 10,
+          "title": "Macrodivisão natural do espaço brasileiro: biomas, domínios e ecossistemas.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "estrangeira",
+      "name": "Língua Estrangeira",
+      "block": "I — Conhecimentos básicos",
+      "kind": "core",
+      "topicCount": 3,
+      "topics": [
+        {
+          "id": "estrangeira-01",
+          "number": 1,
+          "title": "O candidato opta por língua inglesa ou língua espanhola, conforme as regras do edital.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "estrangeira-02",
+          "number": 2,
+          "title": "Língua inglesa.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "estrangeira-03",
+          "number": 3,
+          "title": "Língua espanhola.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "transito",
+      "name": "Legislação de Trânsito",
+      "block": "II — Legislação de trânsito",
+      "kind": "core",
+      "topicCount": 3,
+      "topics": [
+        {
+          "id": "transito-01",
+          "number": 1,
+          "title": "Lei nº 9.503/1997 (Código de Trânsito Brasileiro) e suas alterações.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "transito-02",
+          "number": 2,
+          "title": "Lei nº 5.970/1973 e alterações.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "transito-03",
+          "number": 3,
+          "title": "Resoluções do CONTRAN em vigor, com suas alterações, organizadas por tema.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "administrativo",
+      "name": "Direito Administrativo",
+      "block": "III — Conhecimentos jurídicos",
+      "kind": "core",
+      "topicCount": 9,
+      "topics": [
+        {
+          "id": "administrativo-01",
+          "number": 1,
+          "title": "Regime jurídico-administrativo.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "administrativo-02",
+          "number": 2,
+          "title": "Organização administrativa.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "administrativo-03",
+          "number": 3,
+          "title": "Ato administrativo.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "administrativo-04",
+          "number": 4,
+          "title": "Agentes públicos.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "administrativo-05",
+          "number": 5,
+          "title": "Carreira de policial rodoviário federal.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "administrativo-06",
+          "number": 6,
+          "title": "Poderes administrativos.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "administrativo-07",
+          "number": 7,
+          "title": "Licitações e contratações administrativas (Lei nº 14.133/2021 e alterações).",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "administrativo-08",
+          "number": 8,
+          "title": "Controle da Administração Pública: administrativo, judicial e legislativo.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "administrativo-09",
+          "number": 9,
+          "title": "Responsabilidade civil do Estado.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "constitucional",
+      "name": "Direito Constitucional",
+      "block": "III — Conhecimentos jurídicos",
+      "kind": "core",
+      "topicCount": 6,
+      "topics": [
+        {
+          "id": "constitucional-01",
+          "number": 1,
+          "title": "Princípios fundamentais da Constituição Federal.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "constitucional-02",
+          "number": 2,
+          "title": "Poder constituinte.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "constitucional-03",
+          "number": 3,
+          "title": "Direitos e deveres fundamentais.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "constitucional-04",
+          "number": 4,
+          "title": "Organização do Poder Executivo.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "constitucional-05",
+          "number": 5,
+          "title": "Defesa do Estado e das instituições democráticas.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "constitucional-06",
+          "number": 6,
+          "title": "Ordem social.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "penal",
+      "name": "Direito Penal",
+      "block": "III — Conhecimentos jurídicos",
+      "kind": "core",
+      "topicCount": 12,
+      "topics": [
+        {
+          "id": "penal-01",
+          "number": 1,
+          "title": "Princípios básicos do Direito Penal.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-02",
+          "number": 2,
+          "title": "Aplicação da lei penal.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-03",
+          "number": 3,
+          "title": "Teoria do crime.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-04",
+          "number": 4,
+          "title": "Ilicitude: causas de exclusão e excesso punível.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-05",
+          "number": 5,
+          "title": "Culpabilidade.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-06",
+          "number": 6,
+          "title": "Punibilidade e causas de extinção.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-07",
+          "number": 7,
+          "title": "Crimes contra a pessoa.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-08",
+          "number": 8,
+          "title": "Crimes contra o patrimônio.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-09",
+          "number": 9,
+          "title": "Crimes contra a dignidade sexual.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-10",
+          "number": 10,
+          "title": "Crimes contra a incolumidade pública.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-11",
+          "number": 11,
+          "title": "Crimes contra a fé pública.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "penal-12",
+          "number": 12,
+          "title": "Crimes contra a Administração Pública.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "processual",
+      "name": "Direito Processual Penal",
+      "block": "III — Conhecimentos jurídicos",
+      "kind": "core",
+      "topicCount": 8,
+      "topics": [
+        {
+          "id": "processual-01",
+          "number": 1,
+          "title": "Inquérito policial: natureza, características, instauração, diligências, indiciamento, relatório e arquivamento.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "processual-02",
+          "number": 2,
+          "title": "Ação penal.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "processual-03",
+          "number": 3,
+          "title": "Termo Circunstanciado de Ocorrência (Lei nº 9.099/1995).",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "processual-04",
+          "number": 4,
+          "title": "Atos processuais: forma, lugar e tempo.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "processual-05",
+          "number": 5,
+          "title": "Prova.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "processual-06",
+          "number": 6,
+          "title": "Prisão.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "processual-07",
+          "number": 7,
+          "title": "Identificação criminal (art. 5º, LVIII, da Constituição Federal e Lei nº 12.037/2009).",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "processual-08",
+          "number": 8,
+          "title": "Diligências investigatórias, especialmente os arts. 6º e 13 do Código de Processo Penal.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "especial",
+      "name": "Legislação Especial",
+      "block": "III — Conhecimentos jurídicos",
+      "kind": "core",
+      "topicCount": 15,
+      "topics": [
+        {
+          "id": "especial-01",
+          "number": 1,
+          "title": "Lei nº 5.553/1968: apresentação e uso de documentos de identificação pessoal.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-02",
+          "number": 2,
+          "title": "Lei nº 12.037/2009: identificação criminal do civilmente identificado.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-03",
+          "number": 3,
+          "title": "Lei nº 8.069/1990: Estatuto da Criança e do Adolescente.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-04",
+          "number": 4,
+          "title": "Lei nº 8.072/1990: crimes hediondos.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-05",
+          "number": 5,
+          "title": "Decreto nº 1.655/1995: competências da Polícia Rodoviária Federal.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-06",
+          "number": 6,
+          "title": "Decreto nº 11.348/2023: estrutura regimental do Ministério da Justiça e Segurança Pública e competências da PRF.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-07",
+          "number": 7,
+          "title": "Lei nº 9.099/1995: Juizados Especiais Criminais.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-08",
+          "number": 8,
+          "title": "Lei nº 9.455/1997: crimes de tortura.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-09",
+          "number": 9,
+          "title": "Lei nº 9.605/1998: crimes contra o meio ambiente, especialmente os Capítulos III e V.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-10",
+          "number": 10,
+          "title": "Lei nº 10.826/2003: Estatuto do Desarmamento, especialmente o Capítulo IV.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-11",
+          "number": 11,
+          "title": "Lei nº 11.340/2006: Lei Maria da Penha.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-12",
+          "number": 12,
+          "title": "Lei nº 11.343/2006: Sistema Nacional de Políticas Públicas sobre Drogas e crimes da Lei de Drogas.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-13",
+          "number": 13,
+          "title": "Lei nº 12.850/2013: organizações criminosas, investigação criminal e meios de obtenção da prova.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-14",
+          "number": 14,
+          "title": "Lei nº 13.675/2018: Sistema Único de Segurança Pública e Política Nacional de Segurança Pública e Defesa Social.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "especial-15",
+          "number": 15,
+          "title": "Lei nº 13.869/2019: crimes de abuso de autoridade.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "humanos",
+      "name": "Direitos Humanos",
+      "block": "III — Conhecimentos jurídicos",
+      "kind": "core",
+      "topicCount": 7,
+      "topics": [
+        {
+          "id": "humanos-01",
+          "number": 1,
+          "title": "Conceito, fundamentos, características e princípios dos direitos humanos.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "humanos-02",
+          "number": 2,
+          "title": "Dimensões ou gerações dos direitos humanos.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "humanos-03",
+          "number": 3,
+          "title": "Direitos humanos na Constituição Federal de 1988.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "humanos-04",
+          "number": 4,
+          "title": "Declaração Universal dos Direitos Humanos de 1948.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "humanos-05",
+          "number": 5,
+          "title": "Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992).",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "humanos-06",
+          "number": 6,
+          "title": "Sistemas de proteção dos direitos humanos.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "humanos-07",
+          "number": 7,
+          "title": "Direitos humanos e atividade policial.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "antidiscriminatorio",
+      "name": "Direito Antidiscriminatório e Combate ao Racismo",
+      "block": "III — Conhecimentos jurídicos",
+      "kind": "core",
+      "topicCount": 15,
+      "topics": [
+        {
+          "id": "antidiscriminatorio-01",
+          "number": 1,
+          "title": "Direito antidiscriminatório: conceito, fundamentos e finalidade.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-02",
+          "number": 2,
+          "title": "Igualdade formal, igualdade material e dever estatal de proteção.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-03",
+          "number": 3,
+          "title": "Discriminação direta e indireta.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-04",
+          "number": 4,
+          "title": "Racismo individual, estrutural, institucional e recreativo.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-05",
+          "number": 5,
+          "title": "Preconceito, discriminação, intolerância, estereótipos e vieses.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-06",
+          "number": 6,
+          "title": "Ações afirmativas e políticas de promoção da igualdade racial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-07",
+          "number": 7,
+          "title": "Constituição Federal e proteção contra a discriminação racial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-08",
+          "number": 8,
+          "title": "Normas internacionais de prevenção e combate à discriminação racial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-09",
+          "number": 9,
+          "title": "Lei nº 7.716/1989 e alterações.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-10",
+          "number": 10,
+          "title": "Lei nº 12.288/2010: Estatuto da Igualdade Racial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-11",
+          "number": 11,
+          "title": "Letramento racial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-12",
+          "number": 12,
+          "title": "Racismo institucional e atuação dos órgãos de segurança pública.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-13",
+          "number": 13,
+          "title": "Perfilamento racial e abordagem policial sem discriminação.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-14",
+          "number": 14,
+          "title": "Prevenção da violência institucional e proteção de grupos vulnerabilizados.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "antidiscriminatorio-15",
+          "number": 15,
+          "title": "Jurisprudência do STF e do STJ sobre racismo, injúria racial, igualdade e ações afirmativas.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "discursiva",
+      "name": "Prova Discursiva",
+      "block": "Complementar",
+      "kind": "complementary",
+      "topicCount": 6,
+      "topics": [
+        {
+          "id": "discursiva-01",
+          "number": 1,
+          "title": "Texto dissertativo-argumentativo, com a extensão e os critérios definidos no edital.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "discursiva-02",
+          "number": 2,
+          "title": "Estrutura do texto: introdução, desenvolvimento e conclusão.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "discursiva-03",
+          "number": 3,
+          "title": "Planejamento, seleção, organização e progressão dos argumentos.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "discursiva-04",
+          "number": 4,
+          "title": "Coerência, coesão, informatividade e adequação ao tema proposto.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "discursiva-05",
+          "number": 5,
+          "title": "Domínio da modalidade escrita formal da língua portuguesa.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "discursiva-06",
+          "number": 6,
+          "title": "Temas ligados aos objetos de avaliação: atividade policial, segurança pública, trânsito, direitos humanos, combate ao racismo, tecnologia e realidade social brasileira.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    },
+    {
+      "id": "jurisprudencia",
+      "name": "Súmulas e Jurisprudência (STF e STJ)",
+      "block": "Complementar — transversal",
+      "kind": "transversal",
+      "topicCount": 4,
+      "topics": [
+        {
+          "id": "jurisprudencia-01",
+          "number": 1,
+          "title": "Súmulas, súmulas vinculantes, temas de repercussão geral, recursos repetitivos e jurisprudência consolidada do STF e do STJ relacionada aos objetos de avaliação.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "jurisprudencia-02",
+          "number": 2,
+          "title": "Segurança pública, atribuições policiais, poder de polícia, busca pessoal e domiciliar, prisão, uso de algemas, prova ilícita, cadeia de custódia e responsabilidade civil do Estado.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "jurisprudencia-03",
+          "number": 3,
+          "title": "Crimes de trânsito, drogas, armas, organizações criminosas, abuso de autoridade, tortura, violência doméstica, racismo e injúria racial.",
+          "subtopicsAreInSource": true
+        },
+        {
+          "id": "jurisprudencia-04",
+          "number": 4,
+          "title": "Os limites temporais e a forma de cobrança da jurisprudência seguem as disposições do futuro edital.",
+          "subtopicsAreInSource": true
+        }
+      ]
+    }
+  ]
 }
