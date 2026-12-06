@@ -1,0 +1,27 @@
+{
+  "source": "QBStudy — Conteúdo Programático PRF Atualizado, edição 14/10/2026",
+  "base": "Edital PRF nº 1/2021",
+  "cover_total": 136,
+  "discipline_module_count": 17,
+  "items": [
+    {"name": "Língua Portuguesa", "main_topics": 8},
+    {"name": "Raciocínio Lógico-Matemático", "main_topics": 12},
+    {"name": "Informática", "main_topics": 5},
+    {"name": "Física", "main_topics": 8},
+    {"name": "Ética e Cidadania", "main_topics": 5},
+    {"name": "Geopolítica Brasileira", "main_topics": 10},
+    {"name": "Língua Estrangeira", "main_topics": 3},
+    {"name": "Legislação de Trânsito", "main_topics": 3},
+    {"name": "Direito Administrativo", "main_topics": 9},
+    {"name": "Direito Constitucional", "main_topics": 6},
+    {"name": "Direito Penal", "main_topics": 12},
+    {"name": "Direito Processual Penal", "main_topics": 8},
+    {"name": "Legislação Especial", "main_topics": 15},
+    {"name": "Direitos Humanos", "main_topics": 7},
+    {"name": "Direito Antidiscriminatório e Combate ao Racismo", "main_topics": 15},
+    {"name": "Prova Discursiva", "main_topics": 6},
+    {"name": "Súmulas e Jurisprudência (STF e STJ)", "main_topics": 4}
+  ],
+  "counting_rule": "Contar somente tópicos principais. Subitens são detalhamento e não aumentam a contagem.",
+  "status": "Estrutura inicial; transcrição integral e validação tópico a tópico ainda pendentes."
+}
