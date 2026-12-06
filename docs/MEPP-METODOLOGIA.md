@@ -8,6 +8,7 @@ Esta documentação registra como a aplicação traduz a obra. Não substitui o 
 - Aprender assuntos novos.
 - Cada meta reúne no máximo três disciplinas.
 - A meta é dividida em dez quadros; cada quadro representa 10% da evolução.
+- A distribuição pode seguir o efeito Gradiente de Meta descrito pelo autor: tentar alocar menos assuntos na segunda metade (partes 6 a 10). No exemplo de 18 assuntos, o livro sugere 10 na primeira metade e 8 na segunda. A distribuição automática do app é uma sugestão operacional; o usuário pode ajustar o planejamento se a divisão dos materiais do curso pedir outra composição.
 - A meta não é cronograma: não tem prazo final, obrigação de um assunto por dia ou quantidade fixa por semana.
 - Todos os assuntos de uma etapa precisam ser concluídos antes de avançar.
 - A aplicação respeita a sequência dos assuntos dentro de cada disciplina.
