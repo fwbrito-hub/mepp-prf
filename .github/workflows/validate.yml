@@ -1,0 +1,37 @@
+name: Validate MEPP-PRF
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: node --check assets/app.js
+      - name: Validate QBStudy curriculum counts
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const c = JSON.parse(fs.readFileSync('assets/curriculum.json', 'utf8'));
+          const groups = c.subjects.length;
+          const total = c.subjects.reduce((n, s) => n + s.topics.length, 0);
+          const core = c.subjects.filter(s => s.kind === 'core').reduce((n, s) => n + s.topics.length, 0);
+          if (groups !== 17 || total !== 136 || core !== 126) throw new Error(JSON.stringify({groups,total,core}));
+          for (const s of c.subjects) {
+            if (s.topicCount !== s.topics.length) throw new Error('Count mismatch: '+s.id);
+            if (new Set(s.topics.map(t=>t.id)).size !== s.topics.length) throw new Error('Duplicate topic id: '+s.id);
+          }
+          console.log({groups,total,core,complementary:total-core});
+          NODE
